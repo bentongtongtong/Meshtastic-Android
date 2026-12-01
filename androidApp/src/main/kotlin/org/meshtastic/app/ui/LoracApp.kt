@@ -52,7 +52,7 @@ fun LoracApp() {
                 contentAlignment = Alignment.Center,
             ) {
                 if (selectedTab == 0) {
-                    Text("Channels tab (coming soon)")
+                    ChannelsTab()
                 } else {
                     Column(horizontalAlignment = Alignment.CenterHorizontally) {
                         Text("Board Connection tab (coming soon)")
