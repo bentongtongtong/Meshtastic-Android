@@ -73,10 +73,7 @@ fun LoracApp() {
                 if (selectedTab == 0) {
                     ChannelsTab(location = latestLocation)
                 } else {
-                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                        Text("Board Connection tab (coming soon)")
-                        Button(onClick = { showAdvanced = true }) { Text("Advanced") }
-                    }
+                    BoardTab(location = latestLocation, onOpenAdvanced = { showAdvanced = true })
                 }
             }
         }
